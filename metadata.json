@@ -1,0 +1,6 @@
+{
+  "name": "Karpi Daily",
+  "description": "Self-service companion app for Karpi Daily milk, 20L water can, and grocery delivery customers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

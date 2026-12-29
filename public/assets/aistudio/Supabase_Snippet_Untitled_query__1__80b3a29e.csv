@@ -1,0 +1,69 @@
+table_name,column_name,data_type,is_nullable
+customer_pauses,id,uuid,NO
+customer_pauses,shop_id,uuid,NO
+customer_pauses,customer_id,uuid,NO
+customer_pauses,start_date,date,NO
+customer_pauses,end_date,date,NO
+customer_pauses,applies_to,text,NO
+customer_pauses,reason,text,YES
+customer_pauses,created_at,timestamp with time zone,NO
+customers,id,uuid,NO
+customers,shop_id,uuid,NO
+customers,name,text,NO
+customers,door_no,text,NO
+customers,street,text,NO
+customers,phone,text,YES
+customers,route_order,integer,NO
+customers,milk_qty,numeric,NO
+customers,milk_price,numeric,NO
+customers,milk_slot,text,NO
+customers,milk_freq,text,NO
+customers,can_qty,integer,NO
+customers,can_price,numeric,NO
+customers,can_mode,text,NO
+customers,empty_cans_held,integer,NO
+customers,opening_balance,numeric,NO
+customers,is_active,boolean,NO
+customers,created_at,timestamp with time zone,NO
+customers,milk_items,jsonb,NO
+daily_deliveries,id,uuid,NO
+daily_deliveries,shop_id,uuid,NO
+daily_deliveries,customer_id,uuid,NO
+daily_deliveries,delivery_date,date,NO
+daily_deliveries,slot,text,NO
+daily_deliveries,item_type,text,NO
+daily_deliveries,quantity,numeric,NO
+daily_deliveries,unit_price,numeric,NO
+daily_deliveries,status,text,NO
+daily_deliveries,empty_returned,integer,NO
+daily_deliveries,created_at,timestamp with time zone,NO
+daily_deliveries,milk_items,jsonb,YES
+grocery_addons,id,uuid,NO
+grocery_addons,shop_id,uuid,NO
+grocery_addons,customer_id,uuid,NO
+grocery_addons,entry_date,date,NO
+grocery_addons,item_note,text,NO
+grocery_addons,amount,numeric,NO
+grocery_addons,created_at,timestamp with time zone,NO
+milk_products,id,uuid,NO
+milk_products,shop_id,uuid,NO
+milk_products,name,text,NO
+milk_products,price_per_liter,numeric,NO
+milk_products,is_active,boolean,NO
+milk_products,created_at,timestamp with time zone,NO
+payments,id,uuid,NO
+payments,shop_id,uuid,NO
+payments,customer_id,uuid,NO
+payments,payment_date,date,NO
+payments,amount,numeric,NO
+payments,method,text,NO
+payments,billing_month,text,NO
+payments,created_at,timestamp with time zone,NO
+shops,id,uuid,NO
+shops,owner_id,uuid,YES
+shops,shop_name,text,NO
+shops,owner_name,text,NO
+shops,phone,text,YES
+shops,upi_id,text,YES
+shops,is_active,boolean,NO
+shops,created_at,timestamp with time zone,NO

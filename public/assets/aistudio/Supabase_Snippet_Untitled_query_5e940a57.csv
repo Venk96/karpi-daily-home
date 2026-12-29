@@ -1,0 +1,61 @@
+table_name,column_name,data_type,is_nullable,column_default
+customer_pauses,id,uuid,NO,gen_random_uuid()
+customer_pauses,shop_id,uuid,NO,null
+customer_pauses,customer_id,uuid,NO,null
+customer_pauses,start_date,date,NO,null
+customer_pauses,end_date,date,NO,null
+customer_pauses,applies_to,text,NO,'all'::text
+customer_pauses,reason,text,YES,null
+customer_pauses,created_at,timestamp with time zone,NO,now()
+customers,id,uuid,NO,gen_random_uuid()
+customers,shop_id,uuid,NO,null
+customers,name,text,NO,null
+customers,door_no,text,NO,null
+customers,street,text,NO,null
+customers,phone,text,YES,null
+customers,route_order,integer,NO,0
+customers,milk_qty,numeric,NO,0
+customers,milk_price,numeric,NO,60
+customers,milk_slot,text,NO,'none'::text
+customers,milk_freq,text,NO,'none'::text
+customers,can_qty,integer,NO,0
+customers,can_price,numeric,NO,40
+customers,can_mode,text,NO,'none'::text
+customers,empty_cans_held,integer,NO,0
+customers,opening_balance,numeric,NO,0
+customers,is_active,boolean,NO,true
+customers,created_at,timestamp with time zone,NO,now()
+daily_deliveries,id,uuid,NO,gen_random_uuid()
+daily_deliveries,shop_id,uuid,NO,null
+daily_deliveries,customer_id,uuid,NO,null
+daily_deliveries,delivery_date,date,NO,CURRENT_DATE
+daily_deliveries,slot,text,NO,null
+daily_deliveries,item_type,text,NO,null
+daily_deliveries,quantity,numeric,NO,0
+daily_deliveries,unit_price,numeric,NO,null
+daily_deliveries,status,text,NO,null
+daily_deliveries,empty_returned,integer,NO,0
+daily_deliveries,created_at,timestamp with time zone,NO,now()
+grocery_addons,id,uuid,NO,gen_random_uuid()
+grocery_addons,shop_id,uuid,NO,null
+grocery_addons,customer_id,uuid,NO,null
+grocery_addons,entry_date,date,NO,CURRENT_DATE
+grocery_addons,item_note,text,NO,null
+grocery_addons,amount,numeric,NO,null
+grocery_addons,created_at,timestamp with time zone,NO,now()
+payments,id,uuid,NO,gen_random_uuid()
+payments,shop_id,uuid,NO,null
+payments,customer_id,uuid,NO,null
+payments,payment_date,date,NO,CURRENT_DATE
+payments,amount,numeric,NO,null
+payments,method,text,NO,null
+payments,billing_month,text,NO,null
+payments,created_at,timestamp with time zone,NO,now()
+shops,id,uuid,NO,gen_random_uuid()
+shops,owner_id,uuid,YES,null
+shops,shop_name,text,NO,null
+shops,owner_name,text,NO,null
+shops,phone,text,YES,null
+shops,upi_id,text,YES,null
+shops,is_active,boolean,NO,true
+shops,created_at,timestamp with time zone,NO,now()

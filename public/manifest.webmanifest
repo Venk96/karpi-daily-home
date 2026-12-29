@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "Karpi Daily Home",
+  "short_name": "Karpi Home",
+  "description": "Manage your daily milk, 20L water can, and grocery deliveries with Karpi Daily Home.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0F6A52",
+  "background_color": "#F6F8F7",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
